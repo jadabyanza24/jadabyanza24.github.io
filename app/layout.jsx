@@ -1,3 +1,5 @@
+import '@fontsource-variable/manrope';
+import '@fontsource/caveat/latin-600.css';
 import './globals.css';
 
 export const metadata = {
@@ -6,7 +8,7 @@ export const metadata = {
 };
 
 export const viewport = {
-    themeColor: '#173820',
+    themeColor: '#ffffff',
     width: 'device-width',
     initialScale: 1,
 };
